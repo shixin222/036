@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>化工控制实训装置 - 产品说明书</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft YaHei', Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f5f7fa; }
+        .navbar { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); padding: 1rem 5%; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar ul { list-style: none; display: flex; gap: 2rem; }
+        .navbar a { color: white; text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 5px; transition: all 0.3s; }
+        .navbar a:hover { background: rgba(255,255,255,0.2); }
+        .navbar .active { background: rgba(255,255,255,0.2); }
+        .container { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; }
+        .header { text-align: center; margin-bottom: 2rem; }
+        .header h1 { color: #1e3c72; margin-bottom: 0.5rem; }
+        .header p { color: #666; }
+        .card { background: white; border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 15px rgba(0,0,0,0.08); }
+        .card h2 { color: #2a5298; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #e0e0e0; }
+        .card h3 { color: #333; margin: 1rem 0; }
+        .card ul, .card ol { margin-left: 1.5rem; margin-bottom: 1rem; }
+        .card li { margin-bottom: 0.5rem; }
+        .spec-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        .spec-table th, .spec-table td { padding: 0.8rem; border: 1px solid #e0e0e0; text-align: left; }
+        .spec-table th { background: #f8f9fa; font-weight: 600; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1rem; }
+        .feature-box { background: #f8f9fa; padding: 1.5rem; border-radius: 8px; text-align: center; }
+        .feature-box img { width: 60px; height: 60px; margin-bottom: 1rem; background: #e8f4fd; padding: 10px; border-radius: 50%; }
+        .footer { text-align: center; padding: 2rem; background: #333; color: white; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html" class="active">产品说明书</a></li>
+            <li><a href="features.html">产品特性</a></li>
+            <li><a href="guide.html">使用指南</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>化工控制实训装置</h1>
+            <p>HC-KZ-001型 智能测控实训平台</p>
+        </div>
+
+        <div class="card">
+            <h2>产品概述</h2>
+            <p>化工控制实训装置是一款专为职业院校化工、自动化等专业设计的教学实训设备。该装置集成了光照强度检测、温度监测、智能控制等功能，可实现自动/手动模式切换，是学习工业控制原理的理想平台。</p>
+        </div>
+
+        <div class="card">
+            <h2>主要技术参数</h2>
+            <table class="spec-table">
+                <tr><th>参数名称</th><th>规格</th></tr>
+                <tr><td>工作电压</td><td>DC 12V</td></tr>
+                <tr><td>温度检测范围</td><td>-20°C ~ 80°C</td></tr>
+                <tr><td>光照检测范围</td><td>0 ~ 1000 lux</td></tr>
+                <tr><td>通信方式</td><td>Wi-Fi / 以太网</td></tr>
+                <tr><td>显示方式</td><td>2.4寸TFT彩色显示屏</td></tr>
+                <tr><td>工作环境</td><td>-10°C ~ 50°C</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>功能特性</h2>
+            <div class="feature-grid">
+                <div class="feature-box">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232a5298'%3E%3Cpath d='M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z'/%3E%3C/svg%3E" alt="光照检测">
+                    <h3>光照强度检测</h3>
+                    <p>高精度光照传感器，实时监测环境光照强度，达到阈值自动点亮LED灯</p>
+                </div>
+                <div class="feature-box">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232a5298'%3E%3Cpath d='M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z'/%3E%3C/svg%3E" alt="温度监测">
+                    <h3>温度监测控制</h3>
+                    <p>实时温度采集，温度超过阈值时自动启动风扇散热</p>
+                </div>
+                <div class="feature-box">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232a5298'%3E%3Cpath d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z'/%3E%3C/svg%3E" alt="网络连接">
+                    <h3>网络连接</h3>
+                    <p>支持Wi-Fi连接，远程监控与数据传输，显示屏显示IP地址</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>系统组成</h2>
+            <ol>
+                <li><strong>主控单元：</strong>STM32单片机核心控制模块</li>
+                <li><strong>传感器模块：</strong>光照传感器、温度传感器</li>
+                <li><strong>执行机构：</strong>LED指示灯、直流风扇</li>
+                <li><strong>输入设备：</strong>2个功能按键（主按键、功能按键）</li>
+                <li><strong>显示模块：</strong>2.4寸TFT彩色显示屏</li>
+                <li><strong>通信模块：</strong>Wi-Fi模块</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2>按键功能说明</h2>
+            <ul>
+                <li><strong>主按键：</strong>控制整个系统的开关，短按开机/关机</li>
+                <li><strong>功能按键：</strong>长按切换自动/手动模式，手动模式下短按切换灯和风扇状态</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>显示屏信息展示</h2>
+            <p>显示屏实时显示以下信息：</p>
+            <ul>
+                <li>系统运行状态和工作模式</li>
+                <li>灯和风扇的开关状态</li>
+                <li>光照强度数值（lux）</li>
+                <li>温度数值（°C）</li>
+                <li>网络连接状态和IP地址</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>化工控制实训装置 - 产品说明书</p>
+        <p>© 2024 智能测控设备有限公司</p>
+    </div>
+</body>
+</html>

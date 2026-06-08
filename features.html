@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品特性 - 化工控制实训装置</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft YaHei', Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f5f7fa; }
+        .navbar { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); padding: 1rem 5%; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar ul { list-style: none; display: flex; gap: 2rem; }
+        .navbar a { color: white; text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 5px; transition: all 0.3s; }
+        .navbar a:hover { background: rgba(255,255,255,0.2); }
+        .navbar .active { background: rgba(255,255,255,0.2); }
+        .container { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; }
+        .header { text-align: center; margin-bottom: 2rem; }
+        .header h1 { color: #1e3c72; margin-bottom: 0.5rem; }
+        .header p { color: #666; }
+        .card { background: white; border-radius: 10px; padding: 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 15px rgba(0,0,0,0.08); }
+        .card h2 { color: #2a5298; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #e0e0e0; }
+        .card h3 { color: #333; margin: 1rem 0; }
+        .card ul, .card ol { margin-left: 1.5rem; margin-bottom: 1rem; }
+        .card li { margin-bottom: 0.5rem; }
+        .control-diagram { background: #f8f9fa; padding: 2rem; border-radius: 10px; margin-top: 1rem; }
+        .control-diagram img { width: 100%; max-width: 600px; display: block; margin: 0 auto; }
+        .mode-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        .mode-table th, .mode-table td { padding: 0.8rem; border: 1px solid #e0e0e0; text-align: center; }
+        .mode-table th { background: #f8f9fa; font-weight: 600; }
+        .status-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem; }
+        .status-box { background: #e8f4fd; padding: 1.5rem; border-radius: 8px; }
+        .status-box.success { background: #e8f5e9; }
+        .status-box.warning { background: #fff3e0; }
+        .footer { text-align: center; padding: 2rem; background: #333; color: white; margin-top: 3rem; }
+        .code-block { background: #2d2d2d; color: #ccc; padding: 1rem; border-radius: 5px; font-family: monospace; font-size: 14px; overflow-x: auto; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">产品说明书</a></li>
+            <li><a href="features.html" class="active">产品特性</a></li>
+            <li><a href="guide.html">使用指南</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>产品特性</h1>
+            <p>深入了解化工控制实训装置的核心功能</p>
+        </div>
+
+        <div class="card">
+            <h2>智能检测功能</h2>
+            <div class="status-grid">
+                <div class="status-box">
+                    <h3>光照强度检测</h3>
+                    <p>采用高精度光敏电阻传感器，实时采集环境光照强度数据。</p>
+                    <p><strong>检测范围：</strong>0 ~ 1000 lux</p>
+                    <p><strong>触发阈值：</strong>可配置（默认 300 lux）</p>
+                    <p><strong>响应时间：</strong>&lt; 100ms</p>
+                </div>
+                <div class="status-box">
+                    <h3>温度监测</h3>
+                    <p>内置高精度温度传感器，实时监测设备运行温度。</p>
+                    <p><strong>检测范围：</strong>-20°C ~ 80°C</p>
+                    <p><strong>精度：</strong>±0.5°C</p>
+                    <p><strong>风扇触发：</strong>&gt; 35°C 自动开启</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>控制模式</h2>
+            <table class="mode-table">
+                <tr><th>模式</th><th>触发方式</th><th>功能描述</th></tr>
+                <tr><td>自动模式</td><td>系统上电默认</td><td>根据传感器数据自动控制灯和风扇</td></tr>
+                <tr><td>手动模式</td><td>长按功能键3秒</td><td>手动切换灯和风扇状态</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>手动模式状态组合</h2>
+            <p>手动模式下，短按功能键可循环切换以下四种状态：</p>
+            <div class="status-grid">
+                <div class="status-box">
+                    <strong>状态1：</strong>灯灭 + 风扇停
+                </div>
+                <div class="status-box success">
+                    <strong>状态2：</strong>灯亮 + 风扇停
+                </div>
+                <div class="status-box warning">
+                    <strong>状态3：</strong>灯灭 + 风扇转
+                </div>
+                <div class="status-box">
+                    <strong>状态4：</strong>灯亮 + 风扇转
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>按键功能说明</h2>
+            <ul>
+                <li><strong>主按键（KEY1）：</strong>系统电源开关，短按开机/关机</li>
+                <li><strong>功能按键（KEY2）：</strong>
+                    <ul>
+                        <li>长按（&gt;3秒）：切换自动/手动模式</li>
+                        <li>短按（手动模式）：切换灯和风扇状态</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>网络连接功能</h2>
+            <p>设备支持Wi-Fi网络连接，实现远程监控和数据传输。</p>
+            <ul>
+                <li>支持 802.11b/g/n 无线标准</li>
+                <li>支持网络切换和配置</li>
+                <li>显示屏显示连接状态和IP地址</li>
+                <li>支持远程控制和数据采集</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>显示屏信息展示</h2>
+            <p>2.4寸TFT彩色显示屏实时显示以下信息：</p>
+            <ol>
+                <li>系统运行状态（运行/待机）</li>
+                <li>当前工作模式（自动/手动）</li>
+                <li>灯状态（亮/灭）</li>
+                <li>风扇状态（运行/停止）</li>
+                <li>光照强度数值（lux）</li>
+                <li>温度数值（°C）</li>
+                <li>网络连接状态</li>
+                <li>IP地址（连接成功后显示）</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>化工控制实训装置 - 产品特性</p>
+        <p>© 2024 智能测控设备有限公司</p>
+    </div>
+</body>
+</html>
